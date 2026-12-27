@@ -1,0 +1,113 @@
+.nx-admin .nx-admin-rewards {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  container-type: inline-size;
+}
+
+.nx-admin .nx-admin-rewards :is(.nx-rewards-header, .nx-rewards-heading, .nx-rewards-dialog-header, .nx-rewards-dialog-footer) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+.nx-admin .nx-admin-rewards .nx-rewards-header p { margin-top: 3px; color: #52525b; font-size: 14px; }
+.nx-admin .nx-admin-rewards .nx-rewards-panel { padding: 0; }
+.nx-admin .nx-admin-rewards .nx-rewards-controls {
+  display: grid;
+  gap: 11px;
+  padding: 14px;
+  border-bottom: 1px solid var(--nx-admin-border);
+}
+.nx-admin .nx-admin-rewards .nx-rewards-muted { color: #52525b; font-size: 12px; }
+.nx-admin .nx-admin-rewards .nx-rewards-filters { display: grid; gap: 8px 14px; align-items: end; }
+.nx-admin .nx-admin-rewards .nx-rewards-filters > button { justify-self: start; }
+.nx-admin .nx-admin-rewards .nx-rewards-field { display: grid; gap: 5px; min-width: 0; align-content: start; }
+.nx-admin .nx-admin-rewards .nx-rewards-field label { font-size: 13px; font-weight: 550; }
+.nx-admin .nx-admin-rewards .nx-rewards-field label span[aria-hidden] { color: var(--nx-admin-error); }
+.nx-admin .nx-admin-rewards .nx-admin-control { width: 100%; min-width: 0; border-color: var(--nx-admin-border); }
+.nx-admin .nx-admin-rewards .nx-admin-control[aria-invalid="true"] { border-color: var(--nx-admin-error); }
+.nx-admin .nx-admin-rewards .nx-rewards-field-error { color: var(--nx-admin-error); font-size: 12px; }
+.nx-admin .nx-admin-rewards .nx-rewards-search { position: relative; }
+.nx-admin .nx-admin-rewards .nx-rewards-search svg { position: absolute; top: 50%; left: 11px; translate: 0 -50%; color: #52525b; pointer-events: none; }
+.nx-admin .nx-admin-rewards .nx-rewards-search input { padding-inline-start: 34px; }
+.nx-admin .nx-admin-rewards :is(.nx-rewards-secondary, .nx-rewards-icon) {
+  border: 1px solid var(--nx-admin-border);
+  background: var(--nx-admin-surface);
+}
+.nx-admin .nx-admin-rewards .nx-rewards-secondary { padding-inline: 12px; }
+.nx-admin .nx-admin-rewards :is(.nx-rewards-secondary, .nx-rewards-icon):hover:not(:disabled) { border-color: #a1a1aa; background: var(--nx-admin-workspace); }
+.nx-admin .nx-admin-rewards .nx-admin-button--primary:hover:not(:disabled) { background: #3f3f46; }
+.nx-admin .nx-admin-rewards button:disabled { opacity: 0.55; cursor: not-allowed; }
+.nx-admin .nx-admin-rewards .nx-rewards-icon { width: 44px; flex: 0 0 44px; padding: 0; font-size: 15px; }
+.nx-admin .nx-admin-rewards .nx-rewards-danger { color: var(--nx-admin-error); }
+.nx-admin .nx-admin-rewards .nx-rewards-actions { display: flex; gap: 4px; }
+.nx-admin .nx-admin-rewards .nx-rewards-actions + p { margin-top: 3px; }
+
+.nx-admin .nx-admin-rewards .nx-rewards-scroll:focus-visible { outline: 2px solid var(--nx-admin-focus); outline-offset: -2px; }
+.nx-admin .nx-admin-rewards .nx-rewards-scroll-hint { display: none; padding: 7px 12px; color: #52525b; font-size: 12px; }
+.nx-admin .nx-admin-rewards .nx-admin-table { min-width: 760px; }
+.nx-admin .nx-admin-rewards .nx-admin-table thead { color: #52525b; }
+.nx-admin .nx-admin-rewards .nx-admin-table tbody th { background: transparent; font-weight: 400; text-align: left; }
+.nx-admin .nx-admin-rewards .nx-admin-table :is(th, td) { vertical-align: middle; overflow-wrap: anywhere; }
+.nx-admin .nx-admin-rewards .nx-admin-table tbody tr:hover { background: #fafafa; }
+.nx-admin .nx-admin-rewards .nx-admin-table tbody tr:last-child > * { border-bottom: 0; }
+.nx-admin .nx-admin-rewards .nx-admin-table tr > :first-child { width: 30%; }
+.nx-admin .nx-admin-rewards .nx-admin-table tr > :last-child { width: 164px; }
+.nx-admin .nx-admin-rewards .nx-admin-table th strong { display: block; color: var(--nx-admin-text); font-size: 14px; font-weight: 650; }
+.nx-admin .nx-admin-rewards .nx-admin-table code { display: block; margin-top: 3px; font-size: 12px; color: #52525b; }
+.nx-admin .nx-admin-rewards :is(.nx-admin-status, .nx-reward-value) { white-space: nowrap; }
+.nx-admin .nx-admin-rewards .nx-reward-value { font-weight: 650; font-variant-numeric: tabular-nums; }
+.nx-admin .nx-admin-rewards .nx-rewards-created { color: #52525b; font-size: 12px; }
+
+.nx-admin .nx-admin-rewards .nx-rewards-notice {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding: 9px 14px;
+  font-size: 13px;
+  color: #52525b;
+  background: var(--nx-admin-workspace);
+  overflow-wrap: anywhere;
+}
+.nx-admin .nx-admin-rewards .nx-rewards-notice[data-tone="error"] { color: var(--nx-admin-error); background: #fef2f2; }
+.nx-admin .nx-admin-rewards .nx-rewards-notice[data-tone="success"] { color: var(--nx-admin-success); background: #f0fdf4; }
+.nx-admin .nx-admin-rewards .nx-rewards-empty h3 { color: var(--nx-admin-text); font-size: 15px; font-weight: 650; }
+.nx-admin .nx-admin-rewards .nx-rewards-empty p { margin-top: 3px; }
+
+.nx-admin .nx-admin-rewards .nx-rewards-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(566px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  overflow: hidden;
+  padding: 0;
+  border: 1px solid var(--nx-admin-border);
+  border-radius: 10px;
+  color: var(--nx-admin-text);
+  background: var(--nx-admin-surface);
+}
+.nx-admin .nx-admin-rewards .nx-rewards-dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.nx-admin .nx-admin-rewards .nx-rewards-dialog::backdrop { background: #18181b73; }
+.nx-admin .nx-admin-rewards :is(.nx-rewards-dialog-header, .nx-rewards-dialog-body, .nx-rewards-dialog-footer) { padding: 12px 16px; min-width: 0; }
+.nx-admin .nx-admin-rewards .nx-rewards-dialog-header { border-bottom: 1px solid var(--nx-admin-border); flex-wrap: nowrap; }
+.nx-admin .nx-admin-rewards .nx-rewards-dialog-header h2 { font-size: 18px; font-weight: 650; }
+.nx-admin .nx-admin-rewards .nx-rewards-dialog-body { overflow: auto; overscroll-behavior: contain; }
+.nx-admin .nx-admin-rewards .nx-rewards-dialog-body .nx-rewards-notice { margin-bottom: 11px; border-radius: var(--nx-admin-radius); }
+.nx-admin .nx-admin-rewards .nx-rewards-dialog-footer { justify-content: flex-end; border-top: 1px solid var(--nx-admin-border); }
+.nx-admin .nx-admin-rewards .nx-rewards-fields { display: grid; gap: 11px; min-width: 0; }
+.nx-admin .nx-admin-rewards .nx-rewards-fields section { display: grid; gap: 8px; padding-top: 10px; border-top: 1px solid var(--nx-admin-border); }
+.nx-admin .nx-admin-rewards .nx-rewards-fields h3 { font-size: 14px; font-weight: 650; }
+.nx-admin .nx-admin-rewards .nx-rewards-form-grid { display: grid; gap: 8px 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
+.nx-admin .nx-admin-rewards .nx-rewards-toggle { display: inline-flex; align-items: center; width: fit-content; gap: 8px; min-height: 44px; font-size: 13px; cursor: pointer; }
+.nx-admin .nx-admin-rewards .nx-rewards-toggle input { width: 18px; height: 18px; accent-color: var(--nx-admin-primary); }
+
+@container (min-width: 570px) {
+  .nx-admin .nx-admin-rewards .nx-rewards-filters { grid-template-columns: minmax(0, 380px) minmax(140px, 190px) auto; }
+}
+@container (max-width: 759px) {
+  .nx-admin .nx-admin-rewards .nx-rewards-scroll-hint { display: block; }
+}

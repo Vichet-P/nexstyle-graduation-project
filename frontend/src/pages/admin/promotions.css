@@ -1,0 +1,139 @@
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+  container-type: inline-size;
+}
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions :is(.nx-promo-header, .nx-promo-dialog-header, .nx-promo-dialog-footer) {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 14px;
+}
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions > .nx-promo-header p { margin-top: 3px; color: #52525b; font-size: 14px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-panel { padding: 0; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-controls { display: grid; gap: 10px; padding: 14px; border-bottom: 1px solid var(--nx-admin-border); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-muted { color: #52525b; font-size: 12px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-field { display: grid; gap: 5px; min-width: 0; align-content: start; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-field label { font-size: 13px; font-weight: 550; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-field label span[aria-hidden] { color: var(--nx-admin-error); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-control { width: 100%; min-width: 0; border-color: var(--nx-admin-border); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-control[aria-invalid="true"] { border-color: var(--nx-admin-error); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-field-error { color: var(--nx-admin-error); font-size: 12px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-filter-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 8px 14px;
+}
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-search { position: relative; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-search svg { position: absolute; top: 50%; left: 11px; translate: 0 -50%; color: #52525b; pointer-events: none; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-search input { padding-inline-start: 34px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions :is(.nx-promo-secondary, .nx-promo-icon) {
+  border: 1px solid var(--nx-admin-border);
+  background: var(--nx-admin-surface);
+}
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-secondary { padding-inline: 12px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions :is(.nx-promo-secondary,.nx-promo-icon):hover:not(:disabled) { border-color: #a1a1aa; background: var(--nx-admin-workspace); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-button--primary:hover:not(:disabled) { background: #3f3f46; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions button:disabled { opacity: 0.55; cursor: not-allowed; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-icon { width: 44px; flex: 0 0 44px; padding: 0; font-size: 15px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-danger { color: var(--nx-admin-error); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-actions { display: flex; gap: 4px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-actions + p { margin-top: 3px; }
+
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-scroll-hint { display: none; padding: 7px 12px; color: #52525b; font-size: 12px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-scroll:focus-visible { outline: 2px solid var(--nx-admin-focus); outline-offset: -2px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-table { min-width: 1020px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-table thead { color: #52525b; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-table tbody th { background: transparent; font-weight: 400; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-table :is(td, th) { vertical-align: middle; overflow-wrap: anywhere; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-table tbody tr:hover { background: #fafafa; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-table tbody tr:last-child > * { border-bottom: 0; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-table tr > :first-child { width: 16%; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-table tr > :last-child { width: 212px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-admin-status { white-space: nowrap; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  min-width: 44px;
+  color: var(--nx-admin-info);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-value { white-space: nowrap; font-weight: 650; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-schedule { font-size: 12px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-schedule p + p { margin-top: 3px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-schedule span { display: inline-block; min-width: 34px; color: #52525b; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions progress {
+  display: block;
+  width: 64px;
+  height: 6px;
+  margin-top: 5px;
+  overflow: hidden;
+  border: 0;
+  border-radius: 3px;
+  appearance: none;
+  background: var(--nx-admin-border);
+}
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions progress::-webkit-progress-bar { background: var(--nx-admin-border); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions progress::-webkit-progress-value { background: #71717a; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions progress::-moz-progress-bar { background: #71717a; }
+
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-notice {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 12px;
+  padding: 9px 12px;
+  background: var(--nx-admin-workspace);
+  color: #52525b;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-notice[data-tone="error"] { background: #fef2f2; color: var(--nx-admin-error); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-notice[data-tone="success"] { background: #f0fdf4; color: var(--nx-admin-success); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-empty h3 { color: var(--nx-admin-text); font-size: 15px; font-weight: 650; }
+
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-dialog {
+  position: fixed;
+  inset: 0;
+  width: min(620px, calc(100% - 24px));
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--nx-admin-border);
+  border-radius: 10px;
+  background: var(--nx-admin-surface);
+  color: var(--nx-admin-text);
+}
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-dialog[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-dialog::backdrop { background: #18181b73; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions :is(.nx-promo-dialog-header,.nx-promo-dialog-footer,.nx-promo-dialog-body) { padding: 12px 16px; min-width: 0; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-dialog-header { border-bottom: 1px solid var(--nx-admin-border); flex-wrap: nowrap; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-dialog-header h2 { min-width: 0; font-size: 18px; font-weight: 650; overflow-wrap: anywhere; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-dialog-body { overflow: auto; overscroll-behavior: contain; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-dialog-body .nx-promo-notice { margin-bottom: 10px; border-radius: var(--nx-admin-radius); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-dialog-footer { justify-content: flex-end; border-top: 1px solid var(--nx-admin-border); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-fields { display: grid; gap: 13px; min-width: 0; padding: 0; border: 0; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-fields section { display: grid; gap: 8px; padding-top: 9px; border-top: 1px solid var(--nx-admin-border); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-fields section h3 { font-size: 14px; font-weight: 650; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-form-grid { display: grid; gap: 8px 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 210px), 1fr)); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-free-hint { align-self: end; margin-bottom: 9px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-toggle { display: inline-flex; width: fit-content; align-items: center; min-height: 44px; gap: 8px; font-size: 13px; cursor: pointer; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-toggle input { width: 18px; height: 18px; accent-color: var(--nx-admin-primary); }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-usage-facts { display: grid; gap: 9px 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 125px), 1fr)); margin: 0 0 12px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-usage-facts dt { color: #52525b; font-size: 12px; }
+:is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-usage-facts dd { margin: 3px 0 0; font-size: 14px; font-weight: 650; overflow-wrap: anywhere; }
+
+@container (min-width: 490px) {
+  :is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-filter-grid { grid-template-columns: minmax(0, 400px) minmax(150px, 210px); }
+}
+@container (max-width: 1019px) {
+  :is(.nx-admin, .nxs-admin-content) .nx-admin-promotions .nx-promo-scroll-hint { display: block; }
+}

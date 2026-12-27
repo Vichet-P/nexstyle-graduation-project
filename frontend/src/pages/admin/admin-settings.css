@@ -1,0 +1,37 @@
+.admin-settings {
+  display: grid;
+  gap: 14px;
+  max-width: 850px;
+  min-width: 0;
+  padding-bottom: 12px;
+}
+.admin-settings .aset-panel { display: grid; gap: 12px; }
+.aset-panel-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 12px; }
+.aset-muted { margin-top: 4px; color: var(--nx-admin-muted); font-size: 13px; line-height: 1.5; }
+.aset-read-only { color: var(--nx-admin-muted); border-color: var(--nx-admin-border); background: var(--nx-admin-workspace); }
+.aset-account { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr) minmax(0, .75fr); gap: 12px 18px; }
+.aset-account dt { color: var(--nx-admin-muted); font-size: 13px; }
+.aset-account dd { margin-top: 2px; font-size: 14px; font-weight: 550; overflow-wrap: anywhere; }
+.aset-form, .aset-fields { display: grid; gap: 10px; min-width: 0; }
+.aset-fields { grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 12px; }
+.aset-field:first-child { grid-column: 1 / -1; width: min(100%, calc((100% - 12px) / 2)); }
+.aset-field { min-width: 0; }
+.aset-field label { display: block; margin-bottom: 4px; font-size: 13px; font-weight: 600; }
+.aset-password { display: flex; align-items: center; gap: 5px; }
+.aset-password input { min-width: 0; width: 100%; }
+.aset-password input[aria-invalid="true"] { border-color: var(--nx-admin-error); }
+.aset-visibility { flex: 0 0 44px; border: 1px solid var(--nx-admin-border); }
+.aset-visibility:hover:not(:disabled) { background: var(--nx-admin-workspace); }
+.aset-submit { justify-self: start; }
+.admin-settings button:disabled { opacity: .62; cursor: not-allowed; }
+.aset-field-error { margin-top: 4px; color: var(--nx-admin-error); font-size: 12px; line-height: 1.45; }
+.aset-notice { padding: 8px 11px; border: 1px solid var(--nx-admin-border); border-radius: var(--nx-admin-radius); font-size: 13px; line-height: 1.5; }
+.aset-notice--error { color: var(--nx-admin-error); background: #fef2f2; border-color: #fecaca; }
+.aset-notice--success { color: var(--nx-admin-success); background: #f0fdf4; border-color: #bbf7d0; }
+.aset-signin { display: inline-flex; align-items: center; min-height: 44px; text-decoration: underline; text-underline-offset: 3px; font-weight: 600; }
+
+@media (max-width: 600px) {
+  .aset-account, .aset-fields { grid-template-columns: minmax(0, 1fr); }
+  .aset-field:first-child { width: 100%; }
+  .aset-submit { width: 100%; }
+}

@@ -1,0 +1,50 @@
+{
+  "status": "NOT_RUN_AWAITING_APPROVED_ASSETS",
+  "catalogSnapshot": {
+    "indexSha256": null,
+    "modelRevision": null,
+    "eligibleProductIds": []
+  },
+  "protocol": {
+    "limit": 3,
+    "groups": [
+      "identical_image",
+      "alternate_view",
+      "independent_photo"
+    ],
+    "relevance": "Predeclare exact SKU or owner-adjudicated visually relevant product IDs.",
+    "excludeIndependentQueriesFromIndex": true,
+    "neverTreatCosineAsProbability": true
+  },
+  "queryRecordTemplate": {
+    "queryId": null,
+    "group": null,
+    "file": null,
+    "sha256": null,
+    "provenanceAndRights": null,
+    "expectedRelevantProductIds": [],
+    "expectedReason": null,
+    "queryAbsentFromIndex": null,
+    "coldOrWarm": null,
+    "actualTop3": [],
+    "relevantAtRank1": null,
+    "relevantWithinTop3": null,
+    "clientLatencyMs": null,
+    "serverSearchMs": null,
+    "inferenceMs": null,
+    "error": null
+  },
+  "top3EntryTemplate": {
+    "rank": null,
+    "productId": null,
+    "cosineSimilarity": null
+  },
+  "queries": [],
+  "summary": {
+    "executed": 0,
+    "failures": 0,
+    "independentQueries": 0,
+    "independentHitAt1": null,
+    "independentHitAt3": null
+  }
+}

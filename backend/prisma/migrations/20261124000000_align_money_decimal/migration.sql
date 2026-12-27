@@ -1,0 +1,25 @@
+ALTER TABLE `Product`
+  MODIFY `price` DECIMAL(18,0) NOT NULL,
+  MODIFY `discountPrice` DECIMAL(18,0) NULL DEFAULT NULL;
+
+ALTER TABLE `Order`
+  MODIFY `subtotalAmount` DECIMAL(18,0) NOT NULL DEFAULT 0,
+  MODIFY `discountAmount` DECIMAL(18,0) NOT NULL DEFAULT 0,
+  MODIFY `shippingFee` DECIMAL(18,0) NOT NULL DEFAULT 0,
+  MODIFY `totalAmount` DECIMAL(18,0) NOT NULL;
+
+ALTER TABLE `OrderItem`
+  MODIFY `price` DECIMAL(18,0) NOT NULL;
+
+ALTER TABLE `PaymentTransaction`
+  MODIFY `amount` DECIMAL(18,0) NOT NULL;
+
+ALTER TABLE `PromoCode`
+  MODIFY `discountValue` DECIMAL(24,6) NOT NULL,
+  MODIFY `minimumOrderAmount` DECIMAL(18,0) NOT NULL DEFAULT 0;
+
+ALTER TABLE `RewardOption`
+  MODIFY `discountValue` DECIMAL(24,6) NOT NULL;
+
+ALTER TABLE `RewardRedemption`
+  MODIFY `discountValue` DECIMAL(24,6) NOT NULL;

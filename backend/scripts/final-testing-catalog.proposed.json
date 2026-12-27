@@ -1,0 +1,106 @@
+{
+  "status": "APPROVED_STEP_8B",
+  "database": "nexstyle_final_testing",
+  "currency": "VND",
+  "note": "Approved synthetic prices, inventory and six-photo copy mapping. Originals remain untouched.",
+  "categories": [
+    {
+      "key": "sweaters",
+      "name": "Sweaters"
+    },
+    {
+      "key": "tshirts",
+      "name": "T-Shirts"
+    }
+  ],
+  "brands": "No Brand table exists. Product.brand will be null; no commercial brand is inferred.",
+  "products": [
+    {
+      "key": "demo-graphic-sweater",
+      "name": "Graphic Sweater",
+      "category": "sweaters",
+      "brand": null,
+      "gender": "UNISEX",
+      "price": "350000",
+      "discountPrice": null,
+      "isActive": true,
+      "isFeatured": true,
+      "variants": [
+        {
+          "size": "S",
+          "stock": 4
+        },
+        {
+          "size": "M",
+          "stock": 4
+        },
+        {
+          "size": "L",
+          "stock": 4
+        }
+      ],
+      "stock": 12,
+      "images": [
+        {
+          "source": "backend/uploads/products/1781686832500-910618396.jpg",
+          "destination": "selected testing uploads/products/1781686832500-910618396.jpg",
+          "approvalRequired": false
+        },
+        {
+          "source": "backend/uploads/products/1781686832508-759292505.jpg",
+          "destination": "selected testing uploads/products/1781686832508-759292505.jpg",
+          "approvalRequired": false
+        },
+        {
+          "source": "backend/uploads/products/1781686832515-755759944.jpg",
+          "destination": "selected testing uploads/products/1781686832515-755759944.jpg",
+          "approvalRequired": false
+        }
+      ]
+    },
+    {
+      "key": "demo-off-shoulder-tee",
+      "name": "Graphic Off-Shoulder T-shirt",
+      "category": "tshirts",
+      "brand": null,
+      "gender": "WOMEN",
+      "price": "180000",
+      "discountPrice": null,
+      "isActive": true,
+      "isFeatured": true,
+      "variants": [
+        {
+          "size": "S",
+          "stock": 4
+        },
+        {
+          "size": "M",
+          "stock": 4
+        },
+        {
+          "size": "L",
+          "stock": 4
+        }
+      ],
+      "stock": 12,
+      "images": [
+        {
+          "source": "backend/uploads/products/1781707369654-641521468.jpg",
+          "destination": "selected testing uploads/products/1781707369654-641521468.jpg",
+          "approvalRequired": false
+        },
+        {
+          "source": "backend/uploads/products/1781707369663-450605859.jpg",
+          "destination": "selected testing uploads/products/1781707369663-450605859.jpg",
+          "approvalRequired": false
+        },
+        {
+          "source": "backend/uploads/products/1781707369674-559356015.jpg",
+          "destination": "selected testing uploads/products/1781707369674-559356015.jpg",
+          "approvalRequired": false
+        }
+      ]
+    }
+  ],
+  "laterExpansion": "Add approved genuine photographs for shirts, trousers, jackets and dresses before proposing additional products. Two products cannot support broad visual-retrieval quality claims."
+}

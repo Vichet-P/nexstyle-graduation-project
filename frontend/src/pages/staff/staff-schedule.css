@@ -1,0 +1,91 @@
+.stsch-workspace {
+  display: grid;
+  gap: 14px;
+  max-width: 1500px;
+  min-width: 0;
+  margin-inline: auto;
+  padding: clamp(12px, 2.4vw, 26px);
+  container-type: inline-size;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+
+.stsch-page-head, .stsch-section-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px 16px;
+}
+.stsch-page-head h1 { font-size: clamp(21px, 2.6vw, 27px); font-weight: 650; line-height: 1.25; }
+.stsch-page-head p, .stsch-section-head p { margin-top: 3px; }
+.stsch-muted { color: var(--nxs-muted); }
+.stsch-refresh { background: var(--nxs-primary); border-color: var(--nxs-primary); color: #fff; }
+.stsch-refresh:hover { background: var(--nxs-sidebar); }
+.stsch-refresh:disabled { cursor: wait; opacity: .7; }
+
+.stsch-metrics { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.stsch-panel {
+  min-width: 0;
+  border: 1px solid var(--nxs-border);
+  border-radius: 8px;
+  background: var(--nxs-surface);
+}
+.stsch-metric { padding: 10px 12px; }
+.stsch-metric dt, .stsch-day-heading, .stsch-agenda-row h3 { font-weight: 650; }
+.stsch-metric dd:not(.stsch-metric-detail) { margin-top: 4px; font-size: 22px; line-height: 1.25; font-weight: 650; }
+.stsch-metric dd.stsch-metric-detail { margin-top: 3px; color: var(--nxs-muted); font-size: 12px; }
+.stsch-next { grid-column: 1 / -1; }
+.stsch-metric.stsch-next dd:not(.stsch-metric-detail) { font-size: 15px; }
+.stsch-metric .stsch-shifts { flex-wrap: wrap; }
+
+.stsch-section-head { padding: 12px; border-bottom: 1px solid var(--nxs-border); }
+.stsch-section-head h2 { font-size: 16px; font-weight: 650; line-height: 1.35; }
+.stsch-week-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.stsch-icon { width: 44px; padding: 0; }
+.stsch-icon svg, .stsch-refresh svg { flex-shrink: 0; }
+.stsch-week { display: block; }
+.stsch-day, .stsch-agenda-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 8px;
+  padding: 9px 12px;
+}
+.stsch-day + .stsch-day, .stsch-agenda-row + .stsch-agenda-row { border-top: 1px solid var(--nxs-border); }
+.stsch-day[data-today="true"] { background: #eef2ff; box-shadow: inset 3px 0 #6366f1; }
+.stsch-day-heading { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 6px; }
+.stsch-day-short { display: none; }
+.stsch-today {
+  width: fit-content;
+  padding: 1px 5px;
+  border-radius: 4px;
+  background: #e0e7ff;
+  color: #3730a3;
+  font-size: 11px;
+  font-weight: 650;
+}
+.stsch-shifts { display: flex; flex-wrap: wrap; gap: 4px; min-width: 0; }
+.stsch-shifts li { min-width: 0; max-width: 100%; padding: 3px 7px; border-radius: 4px; background: #f4f4f5; font-size: 12px; font-weight: 600; }
+.stsch-no-shift { color: var(--nxs-muted); font-size: 12px; }
+.stsch-state, .stsch-period-empty { padding: 10px 12px; }
+.stsch-period-empty { color: var(--nxs-muted); border-bottom: 1px solid var(--nxs-border); }
+.stsch-notice { padding: 10px 12px; border: 1px solid var(--nxs-border); border-radius: var(--nxs-radius); background: var(--nxs-surface); }
+.stsch-error { color: #991b1b; background: #fef2f2; border-color: #fecaca; }
+.stsch-result { color: #166534; }
+
+@container (min-width: 520px) {
+  .stsch-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .stsch-next { grid-column: auto; }
+  .stsch-agenda-row { grid-template-columns: minmax(145px, 220px) minmax(0, 1fr); }
+}
+
+@container (min-width: 690px) {
+  .stsch-week { display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); }
+  .stsch-day { display: flex; flex-direction: column; min-height: 105px; padding: 10px; }
+  .stsch-day + .stsch-day { border-top: 0; border-inline-start: 1px solid var(--nxs-border); }
+  .stsch-day[data-today="true"] { box-shadow: inset 0 3px #6366f1; }
+  .stsch-day .stsch-shifts { flex-direction: column; align-items: flex-start; }
+  .stsch-day-full { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .stsch-day-short { display: grid; font-weight: 400; }
+}

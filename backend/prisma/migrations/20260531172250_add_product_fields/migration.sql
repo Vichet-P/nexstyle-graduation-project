@@ -1,0 +1,4 @@
+-- AlterTable
+ALTER TABLE `product` ADD COLUMN `brand` VARCHAR(191) NULL,
+    ADD COLUMN `gender` VARCHAR(191) NULL,
+    ADD COLUMN `isFeatured` BOOLEAN NOT NULL DEFAULT false;

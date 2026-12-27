@@ -1,0 +1,76 @@
+.admin-schedules { display: grid; gap: 14px; max-width: 1400px; min-width: 0; margin-inline: auto; padding-bottom: 12px; font-size: 14px; }
+.asched-header, .asched-period { display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: flex-start; justify-content: space-between; }
+.asched-muted { color: var(--nx-admin-muted); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.asched-header .asched-muted, .asched-period .asched-muted { margin-top: 4px; }
+.asched-secondary { padding-inline: 12px; border: 1px solid var(--nx-admin-border); background: var(--nx-admin-surface); }
+.asched-secondary:hover:not(:disabled) { background: var(--nx-admin-workspace); }
+.admin-schedules :is(button,input,select):disabled { opacity: .62; cursor: not-allowed; }
+.asched-week-actions { gap: 5px; flex-wrap: nowrap; }
+.asched-icon { width: 44px; flex: 0 0 44px; padding: 0; }
+.asched-controls { display: grid; gap: 12px; }
+.asched-filters { display: grid; grid-template-columns: minmax(175px, 1.4fr) minmax(150px, 1fr) minmax(124px, .65fr); gap: 8px 12px; }
+.asched-filters label, .asched-fields label { display: grid; min-width: 0; gap: 4px; font-size: 13px; font-weight: 600; }
+.asched-filters :is(input,select), .asched-fields :is(input,select) { width: 100%; min-width: 0; font-weight: 400; }
+
+.asched-metrics { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 155px), 1fr)); gap: 10px; }
+.asched-metric dt { font-size: 13px; font-weight: 600; }
+.asched-metric dd { margin-top: 4px; font-size: clamp(18px, 2.2vw, 26px); font-weight: 650; line-height: 1.25; overflow-wrap: anywhere; }
+.admin-schedules .asched-board { padding: 0; }
+.asched-board > header, .asched-board-message { padding: 10px 14px; }
+.asched-board > header .asched-muted { margin-top: 3px; }
+.asched-calendar { position: relative; border-top: 1px solid var(--nx-admin-border); }
+.asched-calendar:focus-visible { outline: 2px solid var(--nx-admin-focus); outline-offset: -2px; }
+.asched-calendar table { min-width: 980px; table-layout: fixed; }
+.asched-calendar .nx-admin-table :is(th,td) { padding: 6px; border-right: 1px solid var(--nx-admin-border); vertical-align: top; }
+.asched-calendar .nx-admin-table :is(th,td):last-child { border-right: 0; }
+.asched-calendar .nx-admin-table tr:last-child td, .asched-calendar .nx-admin-table tbody tr:last-child th { border-bottom: 0; }
+.asched-calendar th:first-child { width: 140px; overflow-wrap: anywhere; }
+.asched-calendar tbody th:first-child { background: var(--nx-admin-surface); padding: 10px; }
+.asched-calendar :is(th,td).is-today { background: #eff6ff; }
+.asched-calendar :is(th,td) span { display: block; }
+.asched-calendar th time { display: block; padding-inline: 3px; }
+.asched-calendar th time span { color: var(--nx-admin-muted); font-size: 12px; font-weight: 400; }
+.asched-unused { text-align: center; padding-top: 4px; color: var(--nx-admin-muted); }
+.asched-entry { min-width: 0; padding: 4px; border: 1px solid var(--nx-admin-border); border-radius: var(--nx-admin-radius); background: var(--nx-admin-workspace); }
+.asched-entry + .asched-entry { margin-top: 4px; }
+.asched-entry-text { display: grid; gap: 1px; min-width: 0; padding-inline: 3px; font-size: 13px; line-height: 1.4; overflow-wrap: anywhere; }
+.asched-entry-text :is(span,small) { color: var(--nx-admin-muted); font-size: 12px; }
+.asched-entry-actions { display: flex; gap: 2px; }
+.asched-entry-actions button:hover:not(:disabled) { background: var(--nx-admin-surface); }
+.asched-entry-actions .asched-remove { color: var(--nx-admin-error); }
+.asched-entry-actions .asched-remove:hover:not(:disabled) { background: #fef2f2; }
+.asched-agenda { border-top: 1px solid var(--nx-admin-border); }
+.asched-week-agenda { display: none; }
+.asched-agenda-day h3 { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; padding: 8px 14px; background: var(--nx-admin-workspace); font-size: 13px; font-weight: 650; }
+.asched-agenda-day ul { padding-inline: 14px; }
+.asched-agenda-day li + li { border-top: 1px solid var(--nx-admin-border); }
+.asched-agenda .asched-entry { display: flex; gap: 5px; align-items: center; justify-content: space-between; padding: 4px 0; border: 0; background: var(--nx-admin-surface); }
+
+.asched-notice { padding: 8px 12px; border: 1px solid var(--nx-admin-border); border-radius: var(--nx-admin-radius); font-size: 13px; line-height: 1.5; }
+.asched-notice--success { background: #f0fdf4; color: var(--nx-admin-success); border-color: #bbf7d0; }
+.asched-notice--warning { background: #fefce8; color: var(--nx-admin-warning); border-color: #f5e7ac; }
+.asched-notice--error { background: #fef2f2; color: var(--nx-admin-error); border-color: #fecaca; }
+.asched-dialog {
+  box-sizing: border-box; width: min(475px, calc(100% - 24px)); max-height: calc(100dvh - 24px); margin: auto; overflow: auto;
+  padding: 18px; border: 1px solid var(--nx-admin-border); border-radius: 8px; background: var(--nx-admin-surface); color: var(--nx-admin-text);
+}
+.asched-dialog::backdrop { background: #18181b70; }
+.asched-dialog > .asched-muted { margin-top: 5px; }
+.asched-form, .asched-fields { display: grid; gap: 10px; min-width: 0; }
+.asched-form { margin-top: 14px; }
+.asched-form-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px 12px; }
+.asched-dialog-actions { justify-content: flex-end; }
+.asched-dialog .asched-dialog-actions .asched-danger { background: #991b1b; }
+.asched-delete-target { display: grid; gap: 3px; padding: 8px 10px; margin-top: 10px; border-radius: var(--nx-admin-radius); background: var(--nx-admin-workspace); font-size: 13px; overflow-wrap: anywhere; }
+
+@media (max-width: 799px) {
+  .asched-calendar { display: none; }
+  .asched-week-agenda { display: block; }
+}
+@media (max-width: 575px) {
+  .asched-filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .asched-filters label:first-child { grid-column: 1 / -1; }
+  .asched-metrics { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .nx-admin .asched-metric { padding: 10px; }
+  .asched-metric dt { font-size: 12px; }
+}

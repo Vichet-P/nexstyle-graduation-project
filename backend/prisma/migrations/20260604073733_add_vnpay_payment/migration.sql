@@ -1,0 +1,4 @@
+-- AlterTable
+ALTER TABLE `order` ADD COLUMN `paidAt` DATETIME(3) NULL,
+    ADD COLUMN `paymentStatus` ENUM('PENDING', 'PAID', 'FAILED') NOT NULL DEFAULT 'PENDING',
+    ADD COLUMN `transactionId` VARCHAR(191) NULL;

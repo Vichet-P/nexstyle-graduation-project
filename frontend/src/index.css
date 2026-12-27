@@ -1,0 +1,149 @@
+@import "tailwindcss";
+
+:root {
+  font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #111827;
+  background: #f9fafb;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  overflow-x: hidden;
+}
+
+button,
+a {
+  transition: all 150ms ease;
+}
+
+.admin-workspace,
+.staff-workspace {
+  background: #eef8f3;
+}
+
+.admin-workspace > div.space-y-6,
+.admin-workspace > div.space-y-5 {
+  min-height: calc(100vh - 9rem);
+  border-radius: 1.5rem;
+  background: #eef8f3;
+  padding: 1.25rem;
+  color: #111827;
+}
+
+.staff-workspace > section {
+  min-height: calc(100vh - 9rem);
+  background: #eef8f3;
+  color: #111827;
+}
+
+.admin-workspace .text-blue-600,
+.staff-workspace .text-blue-600 {
+  color: #059669;
+}
+
+.admin-workspace .bg-gray-950,
+.staff-workspace .bg-gray-950 {
+  background-color: #10b981;
+}
+
+.admin-workspace .text-gray-950,
+.staff-workspace .text-gray-950 {
+  color: #0f172a;
+}
+
+.admin-workspace .hover\:bg-blue-700:hover,
+.admin-workspace .hover\:bg-gray-950:hover,
+.staff-workspace .hover\:bg-blue-700:hover,
+.staff-workspace .hover\:bg-gray-950:hover {
+  background-color: #059669;
+}
+
+.admin-workspace .hover\:border-gray-950:hover,
+.staff-workspace .hover\:border-gray-950:hover {
+  border-color: #34d399;
+}
+
+.admin-workspace .hover\:text-gray-950:hover,
+.staff-workspace .hover\:text-gray-950:hover {
+  color: #047857;
+}
+
+.admin-workspace .focus\:border-gray-950:focus,
+.staff-workspace .focus\:border-gray-950:focus {
+  border-color: #34d399;
+  box-shadow: 0 0 0 4px rgba(167, 243, 208, 0.7);
+}
+
+.admin-workspace .border-gray-100,
+.staff-workspace .border-gray-100 {
+  border-color: rgba(255, 255, 255, 0.86);
+}
+
+.admin-workspace .border-gray-200,
+.staff-workspace .border-gray-200 {
+  border-color: #dce8e2;
+}
+
+.admin-workspace .bg-gray-50,
+.staff-workspace .bg-gray-50 {
+  background-color: #f6faf8;
+}
+
+.admin-workspace .bg-gray-100,
+.staff-workspace .bg-gray-100 {
+  background-color: #eaf3ef;
+}
+
+.admin-workspace section.bg-white,
+.admin-workspace div.bg-white,
+.admin-workspace article.bg-white,
+.admin-workspace form.bg-white,
+.admin-workspace aside.bg-white,
+.staff-workspace section.bg-white,
+.staff-workspace div.bg-white,
+.staff-workspace article.bg-white,
+.staff-workspace form.bg-white,
+.staff-workspace aside.bg-white {
+  box-shadow: 0 10px 30px rgba(15, 118, 110, 0.06);
+}
+
+.admin-workspace thead,
+.staff-workspace thead {
+  background-color: #f6faf8;
+  color: #64748b;
+}
+
+.admin-workspace tbody tr:hover,
+.staff-workspace tbody tr:hover {
+  background-color: #f8fbfa;
+}
+
+.admin-workspace input,
+.admin-workspace select,
+.admin-workspace textarea,
+.staff-workspace input,
+.staff-workspace select,
+.staff-workspace textarea {
+  border-color: #dce8e2;
+}
+
+.admin-workspace input[type="checkbox"],
+.staff-workspace input[type="checkbox"] {
+  accent-color: #10b981;
+}
+
+.admin-workspace [class*="rounded-[1.5rem]"],
+.admin-workspace [class*="rounded-[1.25rem]"],
+.admin-workspace .rounded-2xl,
+.staff-workspace [class*="rounded-[1.5rem]"],
+.staff-workspace [class*="rounded-[1.25rem]"],
+.staff-workspace .rounded-2xl {
+  border-radius: 0.75rem;
+}
+
+.admin-workspace .shadow-2xl,
+.staff-workspace .shadow-2xl {
+  box-shadow: 0 28px 80px rgba(15, 118, 110, 0.18);
+}

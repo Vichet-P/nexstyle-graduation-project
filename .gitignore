@@ -1,0 +1,120 @@
+# ============================================================
+# NexStyle E-Commerce Platform
+# ============================================================
+
+# ------------------------------------------------------------
+# Dependencies
+# ------------------------------------------------------------
+node_modules/
+
+# ------------------------------------------------------------
+# Environment variables and credentials
+# ------------------------------------------------------------
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+*.pem
+*.key
+*.p12
+*.pfx
+
+# ------------------------------------------------------------
+# Build output and generated caches
+# ------------------------------------------------------------
+build/
+dist/
+dist-ssr/
+.vite/
+.cache/
+coverage/
+
+# ------------------------------------------------------------
+# Prisma generated client
+# ------------------------------------------------------------
+/backend/src/generated/prisma/
+
+# ------------------------------------------------------------
+# AI visual search generated artifacts
+# ------------------------------------------------------------
+/backend/.visual-search/
+
+# ------------------------------------------------------------
+# Private customer data and runtime uploads
+# ------------------------------------------------------------
+/backend/.support-files/
+/backend/uploads/
+
+# ------------------------------------------------------------
+# Database runtime and backups
+# ------------------------------------------------------------
+/backend/commerce-baseline/.runtime/
+/backend/migration-backups/
+/nexstyle-db-backups/
+/nexstyle-development-archive/
+
+*.ibd
+*.sql.gz
+*.dump
+*.bak
+
+# ------------------------------------------------------------
+# Logs
+# ------------------------------------------------------------
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# ------------------------------------------------------------
+# Automated testing artifacts
+# ------------------------------------------------------------
+playwright-report/
+test-results/
+blob-report/
+playwright/.cache/
+playwright/.auth/
+tests/e2e/.auth/
+.nyc_output/
+
+# ------------------------------------------------------------
+# Local archives
+# ------------------------------------------------------------
+*.zip
+*.rar
+*.7z
+*.tar.gz
+
+# ------------------------------------------------------------
+# Local development sessions
+# ------------------------------------------------------------
+/codex-session-*
+
+# ------------------------------------------------------------
+# Internal documentation pending publication review
+# ------------------------------------------------------------
+/docs/development-evidence.md
+/docs/remediation-plan.pdf
+/docs/technical-audit-report.pdf
+
+# ------------------------------------------------------------
+# IDE and operating system
+# ------------------------------------------------------------
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp
+*.swo
+
+# ------------------------------------------------------------
+# Temporary files
+# ------------------------------------------------------------
+*.tmp
+*.temp
